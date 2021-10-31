@@ -10,6 +10,3 @@
 - User will automatically be redirected to the polls index page if the voting is not allowed.
 - Every page has navigated buttons to all of the relative pages.
 - Use Bootstrap for styling to make the app look nicer and better.
-
-# Retrospective
-TBA
